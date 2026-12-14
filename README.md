@@ -1,3 +1,8 @@
+**## Website link**
+https://thang2023xd.github.io/cs11-web-port/
+
+
+
 # Counter-Strike 1.1 Web Port
 
 A browser launcher for the CS 1.1 game files, using Xash3D FWGS and WebAssembly.
@@ -18,12 +23,6 @@ py .\split_assets.py .\valve.zip
 ```
 
 Replace `D:\Games\Counter-Strike 1.1` with the actual game folder. The first command creates `valve.zip` beside the scripts; the second creates `assets.zip` and `pak0.pak` beside that ZIP. If Python's `py` launcher is unavailable, use `python` in both commands instead. If the scripts are placed inside the game folder itself, run `py .\makezip.py` without the game-folder argument, then `py .\split_assets.py`.
-
-## Publish the launcher with GitHub Pages
-
-Push this repository to GitHub, then open **Settings → Pages** and choose **GitHub Actions** as the build and deployment source. The workflow deploys `index.html` on each push to `main`.
-
-The published page contains the launcher code, not the game installation. Each player must provide their own game data through the launcher's file picker. Do not add `CS11/`, `valve.zip`, `assets.zip`, or `pak0.pak` to a public repository or Pages deployment unless you have redistribution rights for those files.
 
 ## Navigation files
 
